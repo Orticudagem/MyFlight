@@ -12,7 +12,7 @@ public class App {
         GerenciadorVoos gerVoos = new GerenciadorVoos();
 
         
-        CiaAerea gol = new CiaAerea("G3", "Gol Linhas Aéreas");
+        CiaAerea gol = new CiaAerea("G3", "Gol Linhas Aereas");
         CiaAerea latam = new CiaAerea("JJ", "Latam Airlines");
         gerCias.adiciona(gol);
         gerCias.adiciona(latam);
@@ -26,7 +26,7 @@ public class App {
       
         Aeroporto poa = new Aeroporto("POA", "Salgado Filho", new Geo(-29.9939, -51.1711));
         Aeroporto gru = new Aeroporto("GRU", "Guarulhos", new Geo(-23.4356, -46.4731));
-        Aeroporto gig = new Aeroporto("GIG", "Galeão", new Geo(-22.8090, -43.2506));
+        Aeroporto gig = new Aeroporto("GIG", "Galeao", new Geo(-22.8090, -43.2506));
         gerAeroportos.adiciona(poa);
         gerAeroportos.adiciona(gru);
         gerAeroportos.adiciona(gig);

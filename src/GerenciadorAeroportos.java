@@ -4,7 +4,7 @@ public class GerenciadorAeroportos {
     private ArrayList<Aeroporto> aeroportos;
 
     public GerenciadorAeroportos() {
-        aeroportos = new ArrayList<>();
+        aeroportos = new ArrayList<Aeroporto>();
     }
 
     public void adiciona(Aeroporto a) {
@@ -16,7 +16,7 @@ public class GerenciadorAeroportos {
     }
 
     public ArrayList<Aeroporto> buscaPorCodigo(String codigo) {
-        ArrayList<Aeroporto> resultado = new ArrayList<>();
+        ArrayList<Aeroporto> resultado = new ArrayList<Aeroporto>();
         for (Aeroporto a : aeroportos) {
             if (a.getCodigo().equalsIgnoreCase(codigo)) {
                 resultado.add(a);
@@ -26,7 +26,7 @@ public class GerenciadorAeroportos {
     }
 
     public ArrayList<Aeroporto> buscaPorNome(String nome) {
-        ArrayList<Aeroporto> resultado = new ArrayList<>();
+        ArrayList<Aeroporto> resultado = new ArrayList<Aeroporto>();
         for (Aeroporto a : aeroportos) {
             if (a.getNome().equalsIgnoreCase(nome)) {
                 resultado.add(a);

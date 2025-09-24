@@ -4,7 +4,7 @@ public class GerenciadorAeronaves {
     private ArrayList<Aeronave> aeronaves;
 
     public GerenciadorAeronaves() {
-        aeronaves = new ArrayList<>();
+        aeronaves = new ArrayList<Aeronave>();
     }
 
     public void adiciona(Aeronave a) {
@@ -12,11 +12,11 @@ public class GerenciadorAeronaves {
     }
 
     public ArrayList<Aeronave> listarTodas() {
-        return new ArrayList<>(aeronaves);
+        return new ArrayList<Aeronave>(aeronaves);
     }
 
     public ArrayList<Aeronave> buscaPorCodigo(String codigo) {
-        ArrayList<Aeronave> resultado = new ArrayList<>();
+        ArrayList<Aeronave> resultado = new ArrayList<Aeronave>();
         for (Aeronave a : aeronaves) {
             if (a.getCodigo().equalsIgnoreCase(codigo)) {
                 resultado.add(a);
@@ -26,7 +26,7 @@ public class GerenciadorAeronaves {
     }
 
     public ArrayList<Aeronave> buscaPorDescricao(String descricao) {
-        ArrayList<Aeronave> resultado = new ArrayList<>();
+        ArrayList<Aeronave> resultado = new ArrayList<Aeronave>();
         for (Aeronave a : aeronaves) {
             if (a.getDescricao().equalsIgnoreCase(descricao)) {
                 resultado.add(a);

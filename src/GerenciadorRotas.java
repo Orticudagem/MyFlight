@@ -4,7 +4,7 @@ public class GerenciadorRotas {
     private ArrayList<Rota> rotas;
 
     public GerenciadorRotas() {
-        rotas = new ArrayList<>();
+        rotas = new ArrayList<Rota>();
     }
 
     public void adiciona(Rota r) {
@@ -12,7 +12,7 @@ public class GerenciadorRotas {
     }
 
     public ArrayList<Rota> listarTodas() {
-        return new ArrayList<>(rotas);
+        return new ArrayList<Rota>(rotas);
     }
 
     public ArrayList<Rota> buscaPorCia(String codigoCia) {
@@ -36,7 +36,7 @@ public class GerenciadorRotas {
     }
 
     public ArrayList<Rota> buscaPorDestino(String codigoAeroporto) {
-        ArrayList<Rota> resultado = new ArrayList<>();
+        ArrayList<Rota> resultado = new ArrayList<Rota>();
         for (Rota r : rotas) {
             if (r.getDestino().getCodigo().equalsIgnoreCase(codigoAeroporto)) {
                 resultado.add(r);
